@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halo, {{.Nama}}!</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f4f7; font-family:Arial, Helvetica, sans-serif;">
+  <!-- Preheader (teks singkat yang muncul di preview inbox, tersembunyi di body) -->
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0;">
+    Halo {{.Nama}}, berikut informasi akun {{.Title}} kamu.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f4f7; padding:24px 0;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px; max-width:100%; background-color:#ffffff; border-radius:8px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#2563eb; padding:24px 32px;">
+              <h1 style="margin:0; font-size:20px; line-height:1.4; color:#ffffff; font-weight:600;">
+                Halo, {{.Nama}}! 👋
+              </h1>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:32px;">
+              <p style="margin:0 0 16px; font-size:15px; line-height:1.6; color:#333333;">
+                Halo {{.Nama}},
+              </p>
+              <p style="margin:0 0 16px; font-size:15px; line-height:1.6; color:#333333;">
+                Berikut adalah informasi akun kamu sebagai <strong>{{.Title}}</strong>:
+              </p>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px; border:1px solid #e5e7eb; border-radius:6px;">
+                <tr>
+                  <td style="padding:12px 16px; font-size:14px; color:#6b7280; width:120px;">Email</td>
+                  <td style="padding:12px 16px; font-size:14px; color:#111827; border-left:1px solid #e5e7eb;">{{.Email}}</td>
+                </tr>
+              
+              </table>
+
+              <p style="margin:0; font-size:15px; line-height:1.6; color:#333333;">
+                Terima kasih,<br>
+                Tim Golang
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:20px 32px; background-color:#f4f4f7; border-top:1px solid #e5e7eb;">
+              <p style="margin:0; font-size:12px; line-height:1.5; color:#9ca3af; text-align:center;">
+                Email ini dikirim secara otomatis, mohon tidak membalas pesan ini.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

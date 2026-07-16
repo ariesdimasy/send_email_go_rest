@@ -1,0 +1,144 @@
+{
+    "people": [
+        {
+            "id": 1,
+            "nama": "Bewildered Toad2018",
+            "email": "bewildered.toad2018@maildrop.cc",
+            "password": "84271563",
+            "title": "Software Engineer"
+        },
+        {
+            "id": 2,
+            "nama": "Lukas Enembe",
+            "email": "lukas.enembe@maildrop.cc",
+            "password": "13875264",
+            "title": "Product Manager"
+        },
+        {
+            "id": 3,
+            "nama": "Ganesha Angular",
+            "email": "ganesha.angular@maildrop.cc",
+            "password": "56218473",
+            "title": "Frontend Developer"
+        },
+        {
+            "id": 4,
+            "nama": "Rawanda Gustavo",
+            "email": "rawanda.gustavo@maildrop.cc",
+            "password": "71463852",
+            "title": "Data Analyst"
+        },
+        {
+            "id": 5,
+            "nama": "Justin Trudeo",
+            "email": "justin.trudeo@maildrop.cc",
+            "password": "28564713",
+            "title": "HR Manager"
+        },
+        {
+            "id": 6,
+            "nama": "Joni Laksono",
+            "email": "joni.laksono@maildrop.cc",
+            "password": "63821475",
+            "title": "Marketing Specialist"
+        },
+        {
+            "id": 7,
+            "nama": "Kunto Afandi",
+            "email": "kunto.afandi@maildrop.cc",
+            "password": "45178263",
+            "title": "Sales Executive"
+        },
+        {
+            "id": 8,
+            "nama": "Jennifer Aston",
+            "email": "jennifer.aston@maildrop.cc",
+            "password": "82736154",
+            "title": "UI/UX Designer"
+        },
+        {
+            "id": 9,
+            "nama": "Peter Sondakh",
+            "email": "peter.sondakh@maildrop.cc",
+            "password": "17452683",
+            "title": "DevOps Engineer"
+        },
+        {
+            "id": 10,
+            "nama": "Nosferatu Gigi",
+            "email": "nosferatu.gigi@maildrop.cc",
+            "password": "53867214",
+            "title": "QA Engineer"
+        },
+        {
+            "id": 11,
+            "nama": "Fakhrul Arshad",
+            "email": "fakhrul.arshad@maildrop.cc",
+            "password": "24681357",
+            "title": "Finance Manager"
+        },
+        {
+            "id": 12,
+            "nama": "Brewin Toraja",
+            "email": "brewin.toraja@maildrop.cc",
+            "password": "68213547",
+            "title": "Business Analyst"
+        },
+        {
+            "id": 13,
+            "nama": "Santoso Aji",
+            "email": "santoso.aji@maildrop.cc",
+            "password": "31572846",
+            "title": "Customer Support Lead"
+        },
+        {
+            "id": 14,
+            "nama": "Susno Triaji",
+            "email": "susno.triaji@maildrop.cc",
+            "password": "47825163",
+            "title": "Content Writer"
+        },
+        {
+            "id": 15,
+            "nama": "Katerina Dovan",
+            "email": "katerina.dovan@maildrop.cc",
+            "password": "15734286",
+            "title": "Project Manager"
+        },
+        {
+            "id": 16,
+            "nama": "Cecilia Memey",
+            "email": "cecilia.memey@maildrop.cc",
+            "password": "82461735",
+            "title": "System Administrator"
+        },
+        {
+            "id": 17,
+            "nama": "Fandi Akbar",
+            "email": "fandi.akbar@maildrop.cc",
+            "password": "36158427",
+            "title": "Graphic Designer"
+        },
+        {
+            "id": 18,
+            "nama": "Jonathan Joestar",
+            "email": "jonathan.joestar@maildrop.cc",
+            "password": "74213865",
+            "title": "Legal Counsel"
+        },
+        {
+            "id": 19,
+            "nama": "Costelo Damara",
+            "email": "costelo.damara@maildrop.cc",
+            "password": "61385274",
+            "title": "Operations Manager"
+        },
+        {
+            "id": 20,
+            "nama": "Jacinto Hector",
+            "email": "jacinto.hector@maildrop.cc",
+            "password": "28647153",
+            "title": "Account Executive"
+        }
+    ]
+}

@@ -19,9 +19,9 @@ const (
 // supaya bisa di-mock di test tanpa menyentuh SMTP sungguhan.
 var emailSender = SendEmail
 
-func sendToPerson(p models.Person) error {
+func sendToPerson(p models.User) error {
 	body, err := RenderTemplate(templateFilePath, EmailData{
-		Nama:  p.Nama,
+		Nama:  p.Name,
 		Email: p.Email,
 		Title: p.Title,
 	})
@@ -61,7 +61,7 @@ type blastResult struct {
 func BlastEmails() (sent int, failed int, err error) {
 	people := seeds.GetPeople()
 
-	jobs := make(chan models.Person)
+	jobs := make(chan models.User)
 	results := make(chan blastResult)
 
 	var wg sync.WaitGroup

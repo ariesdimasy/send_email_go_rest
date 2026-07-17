@@ -1,20 +1,24 @@
-package main
+package handlers
 
 import (
 	"net/http"
-
 	"send_email_go_rest/lib"
 
 	"github.com/gin-gonic/gin"
 )
 
-func homeHandler(c *gin.Context) {
-	c.JSON(http.StatusOK, gin.H{
-		"message": "Send Email API aktif",
-	})
+type EmailHandler struct{}
+
+func NewEmailHandler() *EmailHandler {
+	return &EmailHandler{}
 }
 
-func sendEmailHandler(c *gin.Context) {
+func (eh *EmailHandler) SetupRoutes(router *gin.RouterGroup) {
+	router.GET("/", eh.HomeHandler)
+	router.GET("/api/send-email", eh.SendEmailHandler)
+}
+
+func (eh *EmailHandler) SendEmailHandler(c *gin.Context) {
 	toEmail := c.Query("email")
 	if toEmail == "" {
 		c.JSON(http.StatusBadRequest, gin.H{
@@ -32,5 +36,11 @@ func sendEmailHandler(c *gin.Context) {
 
 	c.JSON(http.StatusOK, gin.H{
 		"message": "email berhasil dikirim ke " + toEmail,
+	})
+}
+
+func (eh *EmailHandler) HomeHandler(c *gin.Context) {
+	c.JSON(http.StatusOK, gin.H{
+		"message": "Send Email API aktif",
 	})
 }
